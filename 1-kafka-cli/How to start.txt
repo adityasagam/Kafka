@@ -1,0 +1,7 @@
+From https://www.conduktor.io/kafka/how-to-install-apache-kafka-on-mac-with-homebrew
+1. Start zookeeper
+	/usr/local/bin/zookeeper-server-start /usr/local/etc/zookeeper/zoo.cfg
+2. Wait for 20 seconds and Start kafka
+	/usr/local/bin/kafka-server-start /usr/local/etc/kafka/server.properties
+
+
